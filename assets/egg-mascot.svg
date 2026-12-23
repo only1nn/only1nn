@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 200" width="300" height="200" shape-rendering="crispEdges" role="img" aria-label="only1nn 原创像素猫吉祥物">
+  <title>only1nn 原创像素猫 · 隐藏关卡</title>
+  <rect x="4" y="4" width="292" height="192" fill="#2A2245" stroke="#FF7EB6" stroke-width="4"/>
+  <rect x="4" y="4" width="70" height="6" fill="#5EEAD4"/>
+  <rect x="74" y="4" width="70" height="6" fill="#FFD166"/>
+  <rect x="144" y="4" width="70" height="6" fill="#74C0FC"/>
+  <rect x="214" y="4" width="82" height="6" fill="#B197FC"/>
+  <g>
+    <rect x="32" y="36" width="24" height="24" fill="#1A1530"/>
+    <rect x="40" y="44" width="8" height="16" fill="#FFB3D1"/>
+    <rect x="112" y="36" width="24" height="24" fill="#1A1530"/>
+    <rect x="120" y="44" width="8" height="16" fill="#FFB3D1"/>
+    <rect x="24" y="52" width="112" height="80" fill="#1A1530"/>
+    <rect x="32" y="60" width="96" height="64" fill="#FFF6E8"/>
+    <rect x="48" y="76" width="16" height="16" fill="#1A1530"/>
+    <rect x="52" y="80" width="6" height="6" fill="#FFFFFF"/>
+    <rect x="96" y="76" width="16" height="16" fill="#1A1530"/>
+    <rect x="100" y="80" width="6" height="6" fill="#FFFFFF"/>
+    <rect x="32" y="96" width="16" height="8" fill="#FF9EC4"/>
+    <rect x="112" y="96" width="16" height="8" fill="#FF9EC4"/>
+    <rect x="72" y="96" width="16" height="8" fill="#FF9EC4"/>
+    <rect x="64" y="108" width="24" height="8" fill="#1A1530"/>
+    <rect x="24" y="84" width="8" height="8" fill="#FFF6E8"/>
+    <rect x="24" y="104" width="8" height="8" fill="#FFF6E8"/>
+    <rect x="128" y="84" width="8" height="8" fill="#FFF6E8"/>
+    <rect x="128" y="104" width="8" height="8" fill="#FFF6E8"/>
+    <rect x="32" y="132" width="96" height="16" fill="#5EEAD4"/>
+    <rect x="112" y="148" width="16" height="16" fill="#5EEAD4"/>
+    <rect x="40" y="148" width="24" height="16" fill="#1A1530"/>
+    <rect x="48" y="148" width="16" height="12" fill="#FFF6E8"/>
+    <rect x="96" y="148" width="24" height="16" fill="#1A1530"/>
+    <rect x="96" y="148" width="16" height="12" fill="#FFF6E8"/>
+  </g>
+  <rect x="156" y="34" width="124" height="92" fill="#FFFDF8" stroke="#5EEAD4" stroke-width="4"/>
+  <rect x="168" y="126" width="16" height="10" fill="#FFFDF8" stroke="#5EEAD4" stroke-width="4"/>
+  <g font-family="ui-monospace, SFMono-Regular, Consolas, monospace" fill="#2B2340">
+    <text x="168" y="62" font-size="15" font-weight="700">隐藏关卡已解锁</text>
+    <text x="168" y="86" font-size="12" fill="#7A5B6E">愿你今日无 Bug</text>
+    <text x="168" y="106" font-size="12" fill="#7A5B6E">代码一次跑通</text>
+  </g>
+  <rect x="260" y="150" width="8" height="8" fill="#FFD166"/>
+  <rect x="272" y="162" width="6" height="6" fill="#74C0FC"/>
+  <text x="24" y="186" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" font-size="11" fill="#B197FC">ONLY1NN · PIXEL CAT #01</text>
+</svg>

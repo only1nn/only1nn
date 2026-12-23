@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 116" width="1100" height="116" shape-rendering="crispEdges" role="img" aria-label="only1nn 角色状态卡">
+  <title>only1nn 角色状态卡</title>
+  <rect x="4" y="4" width="1092" height="108" fill="#FFFDF8" stroke="#2B2340" stroke-width="4"/>
+  <rect x="4" y="4" width="180" height="6" fill="#FF7EB6"/>
+  <rect x="184" y="4" width="180" height="6" fill="#5EEAD4"/>
+  <rect x="364" y="4" width="180" height="6" fill="#FFD166"/>
+  <rect x="544" y="4" width="180" height="6" fill="#74C0FC"/>
+  <rect x="724" y="4" width="180" height="6" fill="#B197FC"/>
+  <rect x="904" y="4" width="192" height="6" fill="#FF9F7A"/>
+  <g font-family="ui-monospace, SFMono-Regular, Consolas, monospace">
+    <rect x="20" y="26" width="254" height="72" fill="#FFF2F8" stroke="#FF7EB6" stroke-width="3"/>
+    <text x="36" y="52" font-size="13" fill="#7A5B6E">CLASS / 职业</text>
+    <text x="36" y="82" font-size="20" font-weight="700" fill="#2B2340">Java 后端工程师</text>
+    <rect x="290" y="26" width="254" height="72" fill="#E9FCF7" stroke="#5EEAD4" stroke-width="3"/>
+    <text x="306" y="52" font-size="13" fill="#4C7A72">FACTION / 阵营</text>
+    <text x="306" y="82" font-size="20" font-weight="700" fill="#2B2340">二次元 · 安静技术宅</text>
+    <rect x="560" y="26" width="254" height="72" fill="#FFF8E6" stroke="#FFD166" stroke-width="3"/>
+    <text x="576" y="52" font-size="13" fill="#8A7040">SAVE / 存档</text>
+    <text x="576" y="82" font-size="20" font-weight="700" fill="#2B2340">2019-04 至今</text>
+    <rect x="830" y="26" width="250" height="72" fill="#EDF5FF" stroke="#74C0FC" stroke-width="3"/>
+    <text x="846" y="52" font-size="13" fill="#4F6D8C">SIDE QUEST / 据点</text>
+    <text x="846" y="82" font-size="18" font-weight="700" fill="#2B2340">blog.onlycc.ltd</text>
+  </g>
+</svg>
