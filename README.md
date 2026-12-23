@@ -26,9 +26,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java,spring,mysql,redis,kafka,elasticsearch,docker,kubernetes&amp;theme=dark">
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=java,spring,mysql,redis,kafka,elasticsearch,docker,kubernetes&amp;theme=light">
-    <img alt="Java ecosystem skill icons" src="https://skillicons.dev/icons?i=java,spring,mysql,redis,kafka,elasticsearch,docker,kubernetes">
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java%2Cspring%2Cmysql%2Credis%2Ckafka%2Celasticsearch%2Cdocker%2Ckubernetes&amp;theme=dark">
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=java%2Cspring%2Cmysql%2Credis%2Ckafka%2Celasticsearch%2Cdocker%2Ckubernetes&amp;theme=light">
+    <img alt="Java ecosystem skill icons" src="https://skillicons.dev/icons?i=java%2Cspring%2Cmysql%2Credis%2Ckafka%2Celasticsearch%2Cdocker%2Ckubernetes">
   </picture>
 </p>
 
@@ -38,9 +38,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=idea,maven,git,githubactions,linux,astro,html,css&amp;theme=dark">
-    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=idea,maven,git,githubactions,linux,astro,html,css&amp;theme=light">
-    <img alt="tooling and frontend skill icons" src="https://skillicons.dev/icons?i=idea,maven,git,githubactions,linux,astro,html,css">
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=idea%2Cmaven%2Cgit%2Cgithubactions%2Clinux%2Castro%2Chtml%2Ccss&amp;theme=dark">
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=idea%2Cmaven%2Cgit%2Cgithubactions%2Clinux%2Castro%2Chtml%2Ccss&amp;theme=light">
+    <img alt="tooling and frontend skill icons" src="https://skillicons.dev/icons?i=idea%2Cmaven%2Cgit%2Cgithubactions%2Clinux%2Castro%2Chtml%2Ccss">
   </picture>
 </p>
 
