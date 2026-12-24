@@ -31,12 +31,12 @@
     <rect x="96" y="148" width="24" height="16" fill="#1A1530"/>
     <rect x="96" y="148" width="16" height="12" fill="#FFF6E8"/>
   </g>
-  <rect x="156" y="34" width="124" height="92" fill="#FFFDF8" stroke="#5EEAD4" stroke-width="4"/>
-  <rect x="168" y="126" width="16" height="10" fill="#FFFDF8" stroke="#5EEAD4" stroke-width="4"/>
+  <rect x="148" y="34" width="138" height="92" fill="#FFFDF8" stroke="#5EEAD4" stroke-width="4"/>
+  <rect x="160" y="126" width="16" height="10" fill="#FFFDF8" stroke="#5EEAD4" stroke-width="4"/>
   <g font-family="ui-monospace, SFMono-Regular, Consolas, monospace" fill="#2B2340">
-    <text x="168" y="62" font-size="15" font-weight="700">隐藏关卡已解锁</text>
-    <text x="168" y="86" font-size="12" fill="#7A5B6E">愿你今日无 Bug</text>
-    <text x="168" y="106" font-size="12" fill="#7A5B6E">代码一次跑通</text>
+    <text x="165" y="62" font-size="14" font-weight="700">隐藏关卡已解锁</text>
+    <text x="165" y="86" font-size="12" fill="#7A5B6E">愿你今日无 Bug</text>
+    <text x="165" y="106" font-size="12" fill="#7A5B6E">代码一次跑通</text>
   </g>
   <rect x="260" y="150" width="8" height="8" fill="#FFD166"/>
   <rect x="272" y="162" width="6" height="6" fill="#74C0FC"/>
