@@ -1,0 +1,65 @@
+name: generate save data stats
+
+on:
+  schedule:
+    - cron: "15 0 * * 1"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+      - master
+    paths:
+      - "build_stats.py"
+      - ".github/workflows/stats.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Build stats SVGs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python build_stats.py
+
+      - name: Commit and push when changed
+        run: |
+          if git diff --quiet -- assets/stats-light.svg assets/stats-dark.svg; then
+            echo "Save data unchanged."
+            exit 0
+          fi
+          stamp=$(date -u +%Y%m%d)
+          python - "$stamp" <<'PY'
+          import pathlib
+          import re
+          import sys
+
+          stamp = sys.argv[1]
+          for name in ("README.md", "preview.html"):
+              path = pathlib.Path(name)
+              if not path.exists():
+                  continue
+              text = path.read_text(encoding="utf-8")
+              text = re.sub(
+                  r"assets/stats-(light|dark)\.svg(?:\?v=\d+)?",
+                  lambda m: "assets/stats-%s.svg?v=%s" % (m.group(1), stamp),
+                  text,
+              )
+              path.write_text(text, encoding="utf-8")
+          PY
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/stats-light.svg assets/stats-dark.svg README.md preview.html
+          git commit -m "chore: refresh save data stats"
+          git push

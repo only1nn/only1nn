@@ -61,22 +61,9 @@
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=only1nn&amp;show_icons=true&amp;hide_border=true&amp;title_color=FF7EB6&amp;icon_color=5EEAD4&amp;text_color=F7F0FF&amp;bg_color=2A2245">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=only1nn&amp;show_icons=true&amp;hide_border=true&amp;title_color=FF7EB6&amp;icon_color=5EEAD4&amp;text_color=2B2340&amp;bg_color=FFFDF8">
-    <img alt="only1nn GitHub stats" src="https://github-readme-stats.vercel.app/api?username=only1nn&amp;show_icons=true&amp;hide_border=true&amp;title_color=FF7EB6&amp;icon_color=5EEAD4&amp;text_color=2B2340&amp;bg_color=FFFDF8" width="440">
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=only1nn&amp;layout=compact&amp;hide_border=true&amp;title_color=5EEAD4&amp;text_color=F7F0FF&amp;bg_color=2A2245">
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=only1nn&amp;layout=compact&amp;hide_border=true&amp;title_color=5EEAD4&amp;text_color=2B2340&amp;bg_color=FFFDF8">
-    <img alt="top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=only1nn&amp;layout=compact&amp;hide_border=true&amp;title_color=5EEAD4&amp;text_color=2B2340&amp;bg_color=FFFDF8" width="440">
-  </picture>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=only1nn&amp;hide_border=true&amp;title_color=FF7EB6&amp;icon_color=5EEAD4&amp;text_color=F7F0FF&amp;bg_color=2A2245">
-    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=only1nn&amp;hide_border=true&amp;title_color=FF7EB6&amp;icon_color=5EEAD4&amp;text_color=2B2340&amp;bg_color=FFFDF8">
-    <img alt="contribution streak" src="https://streak-stats.demolab.com?user=only1nn&amp;hide_border=true&amp;title_color=FF7EB6&amp;icon_color=5EEAD4&amp;text_color=2B2340&amp;bg_color=FFFDF8" width="440">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/stats-dark.svg?v=20261224">
+    <source media="(prefers-color-scheme: light)" srcset="assets/stats-light.svg?v=20261224">
+    <img alt="only1nn 存档数据：获得星标、提交、累计贡献、公开仓库语言分布与连击记录" src="assets/stats-light.svg?v=20261224" width="100%">
   </picture>
 </p>
 

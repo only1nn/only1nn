@@ -1,0 +1,24 @@
+# Local environment and secrets
+.env
+.env.*
+*.local
+*.key
+*.pem
+*credentials*.json
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# IDE / local workspace
+.idea/
+.vscode/
+*.iml
+
+# Local-only deployment snapshot
+deploy/
+
+# Legacy one-off helper: writes straight to GitHub and bypasses the Gitee mirror workflow
+push_to_github.py
