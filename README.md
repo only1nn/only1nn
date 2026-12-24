@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <img alt="typing" src="https://readme-typing-svg.demolab.com?font=SFMono-Regular&amp;size=17&amp;duration=3000&amp;pause=1200&amp;center=true&amp;vCenter=true&amp;width=760&amp;height=48&amp;color=FF7EB6&amp;lines=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%98%AF%20only1nn%EF%BC%9AJava%20%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91%EF%BC%8C%E4%B9%9F%E6%94%B6%E9%9B%86%E5%A5%BD%E7%9C%8B%E7%9A%84%E4%B8%BB%E9%A2%98%E3%80%82%3B%E5%8D%9A%E5%AE%A2%E5%9C%A8%20blog.onlycc.ltd%EF%BC%8C%E5%81%B6%E5%B0%94%E8%AE%B0%E5%BD%95%E4%BB%A3%E7%A0%81%E4%B8%8E%E6%97%A5%E5%B8%B8%E3%80%82%3B%E4%BB%A3%E7%A0%81%E8%83%BD%E8%B7%91%E5%B0%B1%E5%88%AB%E5%8A%A8%EF%BC%8C%E5%92%96%E5%95%A1%E7%BB%AD%E6%9D%AF%E7%BB%A7%E7%BB%AD%E5%86%99%E3%80%82">
+  <img alt="typing" src="https://readme-typing-svg.demolab.com?font=SFMono-Regular&amp;size=17&amp;duration=3000&amp;pause=1200&amp;center=true&amp;vCenter=true&amp;width=760&amp;height=48&amp;color=FF7EB6&amp;lines=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%98%AF%20only1nn%EF%BC%9AJava%20%E5%90%8E%E7%AB%AF%E5%BC%80%E5%8F%91%EF%BC%8C%E4%B9%9F%E6%94%B6%E9%9B%86%E5%A5%BD%E7%9C%8B%E7%9A%84%E4%B8%BB%E9%A2%98%E3%80%82%3B%E5%8D%9A%E5%AE%A2%E8%97%8F%E5%9C%A8%E4%BA%8C%E8%BF%9B%E5%88%B6%E6%9A%97%E5%8F%B7%E9%87%8C%EF%BC%8C%E5%81%B6%E5%B0%94%E8%AE%B0%E5%BD%95%E4%BB%A3%E7%A0%81%E4%B8%8E%E6%97%A5%E5%B8%B8%E3%80%82%3B%E4%BB%A3%E7%A0%81%E8%83%BD%E8%B7%91%E5%B0%B1%E5%88%AB%E5%8A%A8%EF%BC%8C%E5%92%96%E5%95%A1%E7%BB%AD%E6%9D%AF%E7%BB%A7%E7%BB%AD%E5%86%99%E3%80%82">
 </p>
 
 <p align="center">
@@ -16,6 +16,12 @@
     <source media="(prefers-color-scheme: light)" srcset="assets/hud-card-light.svg">
     <img alt="only1nn 角色状态卡" src="assets/hud-card-light.svg" width="100%">
   </picture>
+</p>
+
+<p align="center">
+  <a href="https://blog.onlycc.ltd" title="打开个人博客">
+    <img alt="个人博客入口：01100010 01101100 01101111 01100111（二进制 blog）" src="assets/blog-binary-link.svg" width="460" height="44">
+  </a>
 </p>
 
 <p align="center">
@@ -45,7 +51,7 @@
 </p>
 
 <p align="center">
-  <a href="https://blog.onlycc.ltd"><img alt="blog" src="https://img.shields.io/badge/Blog-blog.onlycc.ltd-FF7EB6?style=flat-square&amp;logo=rss&amp;logoColor=white"></a>
+  <a href="https://blog.onlycc.ltd"><img alt="个人博客入口（二进制）" src="https://img.shields.io/badge/Blog-01100010%2001101100%2001101111%2001100111-FF7EB6?style=flat-square&amp;logo=rss&amp;logoColor=white"></a>
   <img alt="Java" src="https://img.shields.io/badge/Java-17-ED8B00?style=flat-square&amp;logo=openjdk&amp;logoColor=white">
   <img alt="status" src="https://img.shields.io/badge/Status-在线写码-5EEAD4?style=flat-square">
 </p>
@@ -100,6 +106,6 @@
 </p>
 
 <p align="center">
-  <a href="https://blog.onlycc.ltd"><img alt="Blog" src="https://img.shields.io/badge/Blog-onlycc.ltd-FF7EB6?style=flat-square"></a>
+  <a href="https://blog.onlycc.ltd"><img alt="个人博客入口（二进制）" src="https://img.shields.io/badge/Blog-01100010%2001101100%2001101111%2001100111-FF7EB6?style=flat-square&amp;logo=rss&amp;logoColor=white"></a>
   <a href="https://github.com/only1nn"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-only1nn-2B2340?style=flat-square&amp;logo=github"></a>
 </p>
