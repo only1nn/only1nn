@@ -19,6 +19,7 @@
     <text x="576" y="82" font-size="20" font-weight="700" fill="#2B2340">2019-04 至今</text>
     <rect x="830" y="26" width="250" height="72" fill="#EDF5FF" stroke="#74C0FC" stroke-width="3"/>
     <text x="846" y="52" font-size="13" fill="#4F6D8C">SIDE QUEST / 据点</text>
-    <text x="846" y="82" font-size="18" font-weight="700" fill="#2B2340">blog.onlycc.ltd</text>
+    <text x="846" y="70" font-size="14" font-weight="700" fill="#2B2340">01100010 01101100</text>
+    <text x="846" y="86" font-size="14" font-weight="700" fill="#2B2340">01101111 01100111</text>
   </g>
 </svg>
