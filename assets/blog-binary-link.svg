@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 44" width="460" height="44" shape-rendering="crispEdges" role="img" aria-labelledby="blog-link-title blog-link-desc">
+  <title id="blog-link-title">个人博客入口</title>
+  <desc id="blog-link-desc">二进制暗号 01100010 01101100 01101111 01100111 解码为 blog，点击打开个人博客</desc>
+  <rect x="6" y="11" width="450" height="30" fill="#B197FC"/>
+  <rect x="2" y="4" width="452" height="30" fill="#FFFDF8" stroke="#2B2340" stroke-width="3"/>
+  <rect x="5" y="7" width="70" height="4" fill="#FF7EB6"/>
+  <rect x="75" y="7" width="70" height="4" fill="#5EEAD4"/>
+  <rect x="145" y="7" width="70" height="4" fill="#FFD166"/>
+  <rect x="215" y="7" width="70" height="4" fill="#74C0FC"/>
+  <rect x="285" y="7" width="70" height="4" fill="#B197FC"/>
+  <rect x="355" y="7" width="96" height="4" fill="#FF9F7A"/>
+  <text x="230" y="26" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Consolas, 'Microsoft YaHei', monospace" font-size="16" font-weight="700" fill="#2B2340"><tspan fill="#FF7EB6">[ </tspan>01100010 01101100 01101111 01100111<tspan fill="#FF7EB6"> ]</tspan></text>
+  <rect x="18" y="17" width="6" height="6" fill="#5EEAD4"/>
+  <rect x="430" y="17" width="6" height="6" fill="#FFD166"/>
+  <rect x="436" y="23" width="6" height="6" fill="#74C0FC"/>
+</svg>
