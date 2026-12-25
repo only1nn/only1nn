@@ -62,6 +62,7 @@
 | :--- | :--- | :--- |
 | **[Halo-theme-Onlynn](https://github.com/only1nn/Halo-theme-Onlynn)** | Only，简约实用的 Halo 博客主题模板 | ![Astro](https://img.shields.io/badge/Astro-FF5A03?style=flat-square&amp;logo=astro&amp;logoColor=white) ![stars](https://img.shields.io/github/stars/only1nn/Halo-theme-Onlynn?style=flat-square&amp;color=FF7EB6&amp;label=star) |
 | **[Nannan-vanilla-dark](https://github.com/only1nn/Nannan-vanilla-dark)** | 自研 OpenIDEA 深色主题：100 个界面 token + 119 个编辑器 token，纯数据插件，无需构建 | ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&amp;logo=html5&amp;logoColor=white) ![stars](https://img.shields.io/github/stars/only1nn/Nannan-vanilla-dark?style=flat-square&amp;color=5EEAD4&amp;label=star) |
+| **[field-loop](https://github.com/only1nn/field-loop)** | Java / Spring 文档结构化抽取组件：可验证、可修复、可评测的抽取闭环 | ![Java](https://img.shields.io/badge/Java-21-ED8B00?style=flat-square&amp;logo=openjdk&amp;logoColor=white) ![stars](https://img.shields.io/github/stars/only1nn/field-loop?style=flat-square&amp;color=B197FC&amp;label=star) |
 
 ## 存档数据
 
